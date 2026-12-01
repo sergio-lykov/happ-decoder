@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 32 32">
+  <title>Happ Decoder</title>
+  <rect width="32" height="32" fill="#17181b"/>
+  <path d="M8 11V8h3m10 0h3v3M8 21v3h3m10 0h3v-3M8 16h16" fill="none" stroke="#b6ef67" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
