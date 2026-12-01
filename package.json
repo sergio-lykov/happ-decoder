@@ -6,7 +6,8 @@
   "engines": { "node": ">=22" },
   "scripts": {
     "build": "node scripts/build.mjs",
-    "check": "node --check src/decode.js && node --check src/main.js && node --check scripts/build.mjs",
+    "build:router": "node scripts/build-router.mjs",
+    "check": "node --check src/decode.js && node --check src/main.js && node --check scripts/build.mjs && node --check scripts/build-router.mjs",
     "test": "node --test test/*.test.js",
     "start": "python3 scripts/serve.py"
   },

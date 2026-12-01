@@ -10,6 +10,7 @@ RUN pnpm install --frozen-lockfile --ignore-scripts
 COPY src ./src
 COPY data ./data
 COPY scripts ./scripts
+COPY router ./router
 COPY test ./test
 
 CMD ["pnpm", "build"]

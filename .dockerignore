@@ -7,6 +7,8 @@
 !data/**
 !scripts
 !scripts/**
+!router
+!router/**
 !test
 !test/**
 

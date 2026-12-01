@@ -1,0 +1,10 @@
+{
+  "admin/services/happ-decoder": {
+    "title": "Happ Decoder",
+    "order": 90,
+    "action": {
+      "type": "view",
+      "path": "happ-decoder"
+    }
+  }
+}

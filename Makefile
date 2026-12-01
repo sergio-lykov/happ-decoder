@@ -1,9 +1,12 @@
 COMPOSE = docker compose -f docker-compose.yml
 
-.PHONY: build up restart down bash shell lint test check logs
+.PHONY: build router up restart down bash shell lint test check logs
 
 build:
 	$(COMPOSE) run --rm --build app pnpm build
+
+router:
+	$(COMPOSE) run --rm --build app pnpm build:router
 
 up:
 	$(MAKE) build
